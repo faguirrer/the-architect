@@ -1,0 +1,102 @@
+{
+  "master": "/path/to/Development Film.mov",
+  "output": "waterfront-tower-60s.mp4",
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": "24000/1001",
+  "audio": [
+    {
+      "in": 0.0,
+      "dur": 18.4,
+      "say": "Welcome to the city ... the future is just around the corner. (narrator, city hook)"
+    },
+    {
+      "in": 72.05,
+      "dur": 7.3,
+      "say": "The tower will be much more than just world-class residences. It's enjoying a legendary lifestyle (brand promise)"
+    },
+    {
+      "in": 98.2,
+      "dur": 6.5,
+      "say": "and the famed butler service, a tradition that defines a gold standard and personalized attention. (luxury detail)"
+    },
+    {
+      "in": 354.0,
+      "dur": 33.0,
+      "say": "Closing narrator lines ending in the film's tagline, then its logo card and music tail."
+    }
+  ],
+  "video": [
+    {
+      "in": 0.0,
+      "dur": 18.4
+    },
+    {
+      "in": 168.5,
+      "dur": 4.0
+    },
+    {
+      "in": 176.0,
+      "dur": 3.3
+    },
+    {
+      "in": 72.0,
+      "dur": 2.5
+    },
+    {
+      "in": 100.0,
+      "dur": 2.2
+    },
+    {
+      "in": 112.0,
+      "dur": 1.8
+    },
+    {
+      "in": 144.0,
+      "dur": 3.5
+    },
+    {
+      "in": 92.0,
+      "dur": 2.5
+    },
+    {
+      "in": 180.5,
+      "dur": 3.0
+    },
+    {
+      "in": 188.0,
+      "dur": 3.0
+    },
+    {
+      "in": 300.0,
+      "dur": 3.0
+    },
+    {
+      "in": 268.0,
+      "dur": 3.0
+    },
+    {
+      "in": 372.0,
+      "dur": 3.2
+    },
+    {
+      "in": 375.2,
+      "dur": 8.3
+    }
+  ],
+  "end_card": {
+    "text": "Limited Inventory Available",
+    "dur": 3.5,
+    "font": "cormorant-garamond",
+    "png": "end-card-limited-inventory.png",
+    "match": {
+      "at": 380.5,
+      "text": "Your Tagline Here"
+    }
+  },
+  "fade_in": 0.6,
+  "video_fade_out": 1.0,
+  "audio_fade_out": 2.0
+}
